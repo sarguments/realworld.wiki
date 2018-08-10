@@ -1,0 +1,1 @@
+https://github.com/sarguments/realworld/blob/master/api/README.md#considerations-for-your-backend-with-cors
