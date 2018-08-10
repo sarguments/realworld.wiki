@@ -1,1 +1,1 @@
-Welcome to the realworld wiki!
+스프링 부트를 활용한 백엔드 개발에 관련된 문서들 입니다.
